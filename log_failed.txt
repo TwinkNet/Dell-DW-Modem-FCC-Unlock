@@ -1,0 +1,3 @@
+2026/12/12 16:28:47:499 Start to EnableRadion
+2026/12/12 16:28:47:499 readSystemSKU, 2729: SYStem SKU value is : 0C41
+2026/12/12 16:28:47:499 CServiceMain::EnableRadio, 4139: System SKU is not match, no need unlock fcc lock.
